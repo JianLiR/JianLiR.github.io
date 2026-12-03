@@ -1,0 +1,210 @@
+/*Some Colors and Fonts that i want to use and the --makes it so it becomes a variable instead of having to type the whole hex code*/
+:root{
+    --ink:#26352e; --green:#386550;
+    --leaf:#dce5d7; --cream:#faf8f0;
+    --paper:#f3f0e5; --orange:#d18160;
+    --gold:#e4b455; --muted:#73766b;
+    --serif:'Fraunces',Georgia,serif;--sans:'DM Sans',Arial,sans-serif
+}
+/*The Asterax is a universal selector and in the code it makes it so that an elements width include its padding and border*/
+*{
+    box-sizing:border-box
+}
+/*This lets it glide when you click on a tab instead if it teleporting you to it instantly and it also leaves a space above when it scrolls so that the content is more centered*/
+html{
+    scroll-behavior:smooth;
+    scroll-padding-top:100px
+}
+body{
+    margin:0;
+    background:var(--cream);
+    color:var(--ink);
+    font-family:var(--sans);
+    font-size:15px;
+    line-height:1.65
+}
+/*The display block makes it so the small text below my title shows under insead of beside or anywhere else*/
+img{
+    display:block;
+    max-width:100%;
+    object-fit:cover
+}
+/*The inherit just changes the color of the link or  "a" to the text in this case black (This makes it so it Doesnt show as blue or like a purple that shows after being visited)*/
+a{
+    color:inherit;
+    text-decoration:none
+}
+/*This is for when tab is used on the website it highlights the item being tabed */
+a:focus-visible{
+    outline:3px solid var(--orange);
+    outline-offset:5px;
+    border-radius:3px
+}
+/*The little green bar the top of the page*/
+.announcement{
+    height:32px;
+    background:var(--green);
+    color:#fff;
+    font-size:10px;
+    letter-spacing:.1em;
+    text-align:center;
+    text-transform:uppercase;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:14px
+}
+.announcement span{
+    color:var(--gold);
+    font-size:13px
+}
+.site-header{
+    height:84px;
+    padding:0 clamp(20px,6.5vw,100px);
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    background:var(--cream);
+    position:sticky;
+    top:0;
+    z-index:20;
+    border-bottom:1px solid rgba(38,53,46,.08)
+}
+.brand{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font-family:var(--serif);
+    font-size:23px;
+    font-weight:600;
+    line-height:1
+}
+.brand img{
+    width:43px;
+    height:43px
+}
+.brand i{
+    color:var(--orange);
+    font-style:normal
+}
+.brand small{
+    display:block;
+    margin-top:6px;
+    font:600 7px var(--sans);
+    letter-spacing:.15em;
+    color:var(--green)
+}
+
+
+/* Story.html*/
+.story-hero{
+    display:flex;
+    align-items:center;
+    gap:8%;
+    padding:78px clamp(24px,11vw,165px) 87px;
+    background:var(--leaf)
+}
+.story-hero>div:first-child{width:48%}
+.story-hero h1{font-size:clamp(53px,6.6vw,84px)}
+.story-lede{
+    max-width:390px;
+    color:#5e6a60;
+    font-size:13px;
+    line-height:1.9;
+    margin:0 0 24px
+}
+.story-hero-image{
+    width:44%;height:390px;
+    position:relative
+}
+.story-hero-image img{
+    width:100%;height:100%
+}
+.round-seal{
+    position:absolute;
+    right:-34px;
+    bottom:-24px;
+    width:100px;
+    height:100px;
+    border-radius:50%;
+    background:var(--gold);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    text-align:center;
+    font-size:9px;
+    line-height:1.35;
+    letter-spacing:.1em;
+    transform:rotate(8deg)
+}
+.round-seal b{
+    font-size:20px;
+    color:var(--green)
+}
+.story-note{
+    max-width:760px;
+    padding:94px 24px 100px;
+    margin:auto
+}
+.story-note h2{
+    font:500 clamp(33px,4vw,48px)/1.2 var(--serif);
+    letter-spacing:-.03em;
+    margin:0 0 28px
+}
+.story-note>p:not(.eyebrow){
+    max-width:650px;
+    font-size:12px;
+    line-height:2;
+    color:var(--muted)
+}
+.story-note .text-link{
+    display:inline-block;
+    margin-top:14px
+}
+.values-grid{
+    display:flex;
+    background:var(--paper);
+    padding:65px clamp(24px,10vw,150px);
+    gap:25px
+}
+.values-grid article{
+    flex:1;
+    position:relative;
+    padding:16px 21px 5px;
+    border-left:1px solid #c9cbbd
+}
+.values-grid article>span{
+    font-size:9px;
+    color:var(--orange);
+    font-weight:700;
+    letter-spacing:.12em
+}
+.value-icon{
+    font-size:23px;
+    color:var(--green);
+    margin-top:14px
+}
+.values-grid h3{
+    font:500 23px var(--serif);
+    margin:5px 0
+}
+.values-grid p{
+    font-size:11px;
+    line-height:1.8;
+    color:var(--muted);
+    max-width:255px;
+    margin:0
+}
+.story-end{ 
+    display:flex; align-items:center; gap:9%; padding:72px clamp(24px,12vw,180px)
+}
+.story-end>img{
+    width:49%; height:295px
+}
+.story-end h2{
+    font:500 clamp(35px,4vw,50px)/1.12 var(--serif);
+    margin:0 0 24px;
+    letter-spacing:-.04em
+}
+.story-end .eyebrow{margin-bottom:11px}
