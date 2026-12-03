@@ -282,3 +282,80 @@ a:focus-visible{
     .allergy-note a{
         color:var(--green);font-weight:700;border-bottom:1px solid var(--green)
     }
+
+/*Visit.Html*/
+.visit-intro{
+    padding-top:70px;padding-bottom:57px
+}
+.visit-intro h1{
+    font-size:clamp(65px,8vw,100px)
+}
+.visit-intro>p:last-of-type{
+    max-width:410px
+}
+.visit-layout{
+    display:flex;gap:8%;padding-top:58px;padding-bottom:80px
+}
+.visit-photo{
+    width:55%;height:485px;position:relative
+}
+.visit-photo img{
+    width:100%;height:100%
+}
+.open-badge{
+    position:absolute;left:-17px;bottom:20px;background:var(--cream);padding:13px 17px;font-size:8px;letter-spacing:.12em;line-height:1.65
+}
+.open-badge b{
+    font-size:11px;color:var(--green)
+}
+.pulse-dot{
+    display:inline-block;width:7px;height:7px;border-radius:50%;background:#6c9b68;margin-right:5px;animation:pulse 1.8s ease-out infinite
+}
+.visit-details{
+    flex:1;display:flex;flex-direction:column;justify-content:space-between;padding:4px 0
+}
+.visit-details h2{
+    font:500 40px/1.1 var(--serif);margin:0 0 15px;letter-spacing:-.04em
+}
+.visit-details article>p:not(.eyebrow){
+    font-size:12px;color:var(--muted);line-height:1.9
+}
+.visit-details article .text-link{
+    display:inline-block;margin-top:7px
+}
+.hours{
+    border-top:1px solid #deddd3;padding-top:17px
+}.hours dl{
+    margin:0
+}
+.hours dl>div{
+    display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid #e9e7dd;font-size:10px
+}
+.hours dt{
+    color:var(--muted)
+}
+.hours dd{
+    margin:0;font-weight:700;color:var(--green)
+}
+.contact-note{
+    display:flex;gap:13px;align-items:center;color:var(--green)
+}
+.contact-note>span{
+    font-size:22px;color:var(--orange)
+}
+.contact-note p{
+    font-size:10px;margin:0;line-height:1.8
+}
+.contact-note a{
+    border-bottom:1px solid #aeb8aa;font-weight:700
+}
+.visit-bottom{
+    text-align:center;background:var(--leaf);padding:66px 20px 72px
+}
+.visit-bottom h2{
+    font:500 clamp(38px,4vw,52px)/1.1 var(--serif);margin:0 0 25px;letter-spacing:-.04em
+}
+.visit-bottom .eyebrow{
+    margin-bottom:11px
+}
+@keyframes float{0%,100%{transform:translateY(0) rotate(9deg)}50%{transform:translateY(-9px) rotate(5deg)}}@keyframes drift{to{transform:translateX(-50%)}}@keyframes pulse{0%{box-shadow:0 0 0 0 #6c9b6880}70%{box-shadow:0 0 0 7px #6c9b6800}100%{box-shadow:0 0 0 0 #6c9b6800}}
